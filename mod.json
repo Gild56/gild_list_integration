@@ -1,0 +1,71 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "gild56.gild_list_integration",
+	"name": "Gild List Integration",
+	"version": "v1.0.0",
+	"developer": "Gild56",
+	"description": "A port of the Gild List to Geometry Dash!",
+	"settings": {
+		"placements": {
+			"type": "title",
+			"name": "Placements"
+		},
+		"load-only-on-demonlist": {
+			"type": "bool",
+			"name": "Load only on Demonlist",
+			"default": false,
+			"description": "The level placement won't be loaded or displayed unless you're on the Demonlist screen. On a level page, it will only be shown if you navigated to the level from the Demonlist."
+		},
+		"demonlist": {
+			"type": "title",
+			"name": "Demonlist"
+		},
+		"increase-levels-per-page": {
+			"type": "bool",
+			"name": "Increase levels per page",
+			"default": false,
+			"description": "Increases the number of levels on one page in the demonlist from 10 to 25."
+		},
+		"leaderboards": {
+			"type": "title",
+			"name": "Leaderboards"
+		},
+		"increase-cells-per-page": {
+			"type": "bool",
+			"name": "Increase cells per page",
+			"default": false,
+			"description": "Increases the number of cells on one page in the leaderboards from 25 to 50."
+		},
+		"compact-cells": {
+			"type": "bool",
+			"name": "Compact cells",
+			"default": false,
+			"description": "Makes cells and their contents smaller."
+		}
+	},
+	"resources": {
+		"sprites": [
+			"resources/BGs/*.png",
+			"resources/icons/*.png",
+			"resources/badges/*.png",
+			"resources/flags/*.png",
+			"resources/other/*.png"
+		]
+	},
+	"dependencies": {
+		"geode.node-ids": ">=v1.24.0-beta.1"
+	},
+	"links": {
+		"source": "https://github.com/XBOCTATUK/Global-List-Integration"
+	},
+	"tags": [
+		"online",
+		"interface"
+	]
+}
