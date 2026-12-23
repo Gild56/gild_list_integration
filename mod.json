@@ -18,9 +18,9 @@
 		},
 		"load-only-on-demonlist": {
 			"type": "bool",
-			"name": "Load only on Demonlist",
+			"name": "Load only on list",
 			"default": false,
-			"description": "The level placement won't be loaded or displayed unless you're on the Demonlist screen. On a level page, it will only be shown if you navigated to the level from the Demonlist."
+			"description": "The level placement won't be loaded or displayed unless you're on the list screen. On a level page, it will only be shown if you navigated to the level from the Demonlist."
 		},
 		"demonlist": {
 			"type": "title",
@@ -62,7 +62,7 @@
 		"geode.node-ids": ">=v1.24.0-beta.1"
 	},
 	"links": {
-		"source": "https://github.com/XBOCTATUK/Global-List-Integration"
+		"source": "https://github.com/Gild56/gild_list_integration"
 	},
 	"tags": [
 		"online",
